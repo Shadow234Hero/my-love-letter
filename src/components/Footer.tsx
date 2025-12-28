@@ -9,12 +9,12 @@ const Footer = () => {
         </div>
         
         <h2 className="text-2xl md:text-3xl font-serif font-bold text-foreground mb-4">
-          I Love You More Than Words Can Say
+          At The End, Happiest Year😊
         </h2>
         
         <p className="text-muted-foreground text-lg mb-8 max-w-2xl mx-auto">
-          Thank you for being you. Thank you for loving me. Thank you for everything 
-          you are and everything we will become together.
+          Kuch Faltu Lga Ho Toh Maaf Krna But Just Wanna Say That 
+          You Are The Best Enjoy This Year With HAPPINESS😊🎀
         </p>
         
         <div className="flex items-center justify-center gap-2 text-primary">
