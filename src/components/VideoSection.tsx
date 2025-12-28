@@ -3,8 +3,8 @@ import video1 from "@/assets/video1.mp4";
 import video2 from "@/assets/video2.mp4";
 
 const videos = [
-  { src: video1, caption: "A moment I treasure 💕" },
-  { src: video2, caption: "Making memories with you 🥰" },
+  { src: video1, caption: "Acchi Toh Bohot Lgri Ho💕" },
+  { src: video2, caption: "Thanks For Meowing For Me😊🎀" },
 ];
 
 const VideoSection = () => {
@@ -14,10 +14,10 @@ const VideoSection = () => {
         <div className="text-center mb-12">
           <Play className="w-8 h-8 text-primary mx-auto mb-4" />
           <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground">
-            Our Beautiful Moments
+            Hehe
           </h2>
           <p className="text-muted-foreground mt-4">
-            Every second with you is a memory I cherish
+            Thanks For Being With Me💖
           </p>
         </div>
 
