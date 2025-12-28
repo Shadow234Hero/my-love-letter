@@ -36,12 +36,12 @@ const HeroSection = () => {
         </div>
 
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold text-foreground mb-6 animate-fade-in">
-          To My <span className="text-primary">Beautiful</span> Love
+          Happy New Year <span className="text-primary">PRIJI</span> (BADMOSH)
         </h1>
         
         <p className="text-lg md:text-xl text-muted-foreground font-light max-w-2xl mx-auto animate-fade-in">
-          Every moment with you is a treasure I hold close to my heart.
-          This is my little corner of the internet, dedicated entirely to you.
+          Pta Nhi Kya Krta Rehta Hoon😭🥲🤭
+          Some Small Efforts To Make You Blush And Wish🤭🎀
         </p>
 
         <div className="mt-10 animate-bounce">
