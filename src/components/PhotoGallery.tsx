@@ -8,12 +8,12 @@ import photo5 from "@/assets/photo5.jpg";
 import photo6 from "@/assets/photo6.jpg";
 
 const photos = [
-  { src: photo1, caption: "Absolutely stunning ✨" },
-  { src: photo2, caption: "That adorable face 💕" },
-  { src: photo3, caption: "So beautiful 🌸" },
-  { src: photo4, caption: "My stylish queen 👑" },
-  { src: photo5, caption: "That smile melts my heart 💖" },
-  { src: photo6, caption: "Cutest ever 🥰" },
+  { src: photo1, caption: "Oye Hoyee" },
+  { src: photo2, caption: "Kitni Sundrrr H😭😭" },
+  { src: photo3, caption: "Londa Flatt🌸" },
+  { src: photo4, caption: "Ki Rani Teri Ek...👑" },
+  { src: photo5, caption: "Hawwwww💖" },
+  { src: photo6, caption: "Pri fr🥰" },
 ];
 
 const PhotoGallery = () => {
@@ -25,10 +25,10 @@ const PhotoGallery = () => {
         <div className="text-center mb-12">
           <Heart className="w-8 h-8 text-primary mx-auto mb-4 fill-primary" />
           <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground">
-            My Favorite Photos of You
+            Itni Sundrr Mahila
           </h2>
           <p className="text-muted-foreground mt-4">
-            Every picture captures a moment I treasure forever
+            Ye Dekh Khudko Kitni Pyaari h Yaawrr
           </p>
         </div>
 
