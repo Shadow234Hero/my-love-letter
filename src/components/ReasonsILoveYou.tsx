@@ -5,7 +5,7 @@ const reasons = [
   { icon: Heart, text: "Dil KI Kitni Sacchi Aur Pyaari H" },
   { icon: Star, text: "Tu Toh Ek Star H Whom I Wanted To Shine Forever" },
   { icon: Sparkles, text: "Tera Badmoshi Wala Roop Bhi Mst H" },
-  { icon: Sun, text: "The warmth you bring into my life every day" },
+  { icon: Sun, text: "Aapse Baat Krke Hi Din Bn Jata h" },
   { icon: Moon, text: "Tu Toh Chand se bhi jyada sundrr h yaawr😭😭" },
   { icon: Coffee, text: "Acche Se Compliment Dena Nhi Aata 🥲" },
   { icon: Music, text: "Bs Bs Jyada Khush Mt Ho" },
