@@ -1,14 +1,14 @@
 import { Heart, Star, Sparkles, Sun, Moon, Coffee, Music, Smile } from "lucide-react";
 
 const reasons = [
-  { icon: Smile, text: "Your beautiful smile that lights up every room" },
-  { icon: Heart, text: "The way you care for everyone around you" },
-  { icon: Star, text: "How you make even ordinary moments feel magical" },
-  { icon: Sparkles, text: "Your incredible strength and resilience" },
+  { icon: Smile, text: "Tu Itni Acchi Ldki H..." },
+  { icon: Heart, text: "Dil KI Kitni Sacchi Aur Pyaari H" },
+  { icon: Star, text: "Tu Toh Ek Star H Whom I Wanted To Shine Forever" },
+  { icon: Sparkles, text: "Tera Badmoshi Wala Roop Bhi Mst H" },
   { icon: Sun, text: "The warmth you bring into my life every day" },
-  { icon: Moon, text: "Late night talks that I never want to end" },
-  { icon: Coffee, text: "How you make everything feel like home" },
-  { icon: Music, text: "The way you dance when you think no one is watching" },
+  { icon: Moon, text: "Tu Toh Chand se bhi jyada sundrr h yaawr😭😭" },
+  { icon: Coffee, text: "Acche Se Compliment Dena Nhi Aata 🥲" },
+  { icon: Music, text: "Bs Bs Jyada Khush Mt Ho" },
 ];
 
 const ReasonsILoveYou = () => {
@@ -18,10 +18,10 @@ const ReasonsILoveYou = () => {
         <div className="text-center mb-12">
           <Star className="w-8 h-8 text-primary mx-auto mb-4" />
           <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground">
-            Reasons I Love You
+            Yes I Do Love You...
           </h2>
           <p className="text-muted-foreground mt-4">
-            There are infinite reasons, but here are just a few...
+            Kyu Na Kru??
           </p>
         </div>
 
@@ -41,7 +41,7 @@ const ReasonsILoveYou = () => {
 
         <div className="mt-12 text-center">
           <p className="text-lg text-muted-foreground italic">
-            "And a million more reasons that words could never capture..."
+            "Saare Reasons Btane Baitha Toh Ho Gya... Shyd Koi Reason H Hi Nhi"
           </p>
         </div>
       </div>
